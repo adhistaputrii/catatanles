@@ -1,0 +1,26 @@
+{
+ "name": "Bimbel GrowBee – Kebutuhan Anak Les",
+ "short_name": "GrowBee",
+ "description": "Catat kebutuhan anak les, rekap, dan unduh PDF.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F6F6FE",
+ "theme_color": "#2A2A6C",
+ "lang": "id",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
